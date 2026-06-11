@@ -12,10 +12,32 @@
  * */
 
 
+import java.util.Scanner;
+
 import com.entity.Aluno;
 
 public class Main {
     public static void main(String[] args) {
-        
+        Scanner in = new Scanner(System.in);
+        System.out.println("Quantos alunos pretende adicionar? ");
+        int qtdAlunos = in.nextInt();
+
+        for (int i = 0; i < qtdAlunos; i++) {
+            in.next();
+            System.out.println("\nDigite o nome do Aluno: ");
+            String nome = in.nextLine();
+
+            System.out.println("Digite a quantidade de provas no qual esse aluno teve: ");
+            int qtdProvas = in.nextInt();
+
+            in.next();
+            System.out.println("Digite a turma no qual o aluno se encontra: ");
+            String turma = in.nextLine();
+
+
+
+        }
+
+        in.close();
     }
 }

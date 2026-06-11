@@ -10,9 +10,10 @@ public class Aluno {
 	private int matricula = r.nextInt(100000);
 	private int notaCounter = 0;
 
-	public Aluno(String nome, int quantidadeDeProvas){
+	public Aluno(String nome, int quantidadeDeProvas, String turma){
 		this.nome = nome;
 		nota = new int[quantidadeDeProvas];
+		this.turma = turma;
 	}
 
 	public String getNome(String nome) {
