@@ -22,20 +22,46 @@ public class Main {
         System.out.println("Quantos alunos pretende adicionar? ");
         int qtdAlunos = in.nextInt();
 
+        Aluno[] alunos = new Aluno[qtdAlunos];
+
+
         for (int i = 0; i < qtdAlunos; i++) {
-            in.next();
+            
             System.out.println("\nDigite o nome do Aluno: ");
-            String nome = in.nextLine();
+            String nome = in.next();
 
             System.out.println("Digite a quantidade de provas no qual esse aluno teve: ");
             int qtdProvas = in.nextInt();
 
-            in.next();
+            
             System.out.println("Digite a turma no qual o aluno se encontra: ");
-            String turma = in.nextLine();
+            String turma = in.next();
 
 
+            Aluno aluno = new Aluno(nome, qtdProvas, turma);
 
+
+            for (int j = 0; j < qtdAlunos; j++) {
+                int nota = - 1;
+                while (nota < 0 || nota > 10) {
+                    System.out.println("Digite a nota da prova "+(j+1)+" (0 a 10): ");
+                    nota = in.nextInt();
+                    if (nota < 0 || nota > 10) {
+                        System.out.println("Nota inválida! Digite um valor entre 0 e 10.");
+                    }
+                }
+                aluno.addNota(nota);
+            }
+            alunos[i] = aluno;
+
+        }
+
+        System.out.println("\n===== RESULTADO FINAL =====");
+        for (Aluno a : alunos) {
+            a.exibirNotas();
+            System.out.println("Média: " + a.mediaNotas());
+            System.out.println("Matrícula: " + a.getMatricula());
+            System.out.println("---------------------------");
         }
 
         in.close();

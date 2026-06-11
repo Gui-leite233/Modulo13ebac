@@ -16,7 +16,7 @@ public class Aluno {
 		this.turma = turma;
 	}
 
-	public String getNome(String nome) {
+	public String getNome() {
 	    return this.nome;
 	}
 
@@ -24,7 +24,7 @@ public class Aluno {
 	    this.nome = nome;
 	}
 
-	public String getTurma(String turma) {
+	public String getTurma() {
 	    return this.turma;
 	}
 
@@ -48,7 +48,7 @@ public class Aluno {
 
 
 	public void exibirNotas(){
-		System.out.println("Notas de" + nome + ": ");
+		System.out.println("Notas de " + nome + ": ");
 		for (int i = 0; i < notaCounter; i++) {
 			System.out.println("Prova" + (i+1) + ": " + nota[i]);
 		}
