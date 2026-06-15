@@ -27,7 +27,7 @@ public class Main {
 
         for (int i = 0; i < qtdAlunos; i++) {
             
-            System.out.println("\nDigite o nome do Aluno: ");
+            System.out.println("\nDigite o nome do Aluno ["+ (i+1) +"]: ");
             String nome = in.next();
 
             System.out.println("Digite a quantidade de provas no qual esse aluno teve: ");
@@ -41,7 +41,7 @@ public class Main {
             Aluno aluno = new Aluno(nome, qtdProvas, turma);
 
 
-            for (int j = 0; j < qtdAlunos; j++) {
+            for (int j = 0; j < qtdProvas; j++) {
                 int nota = - 1;
                 while (nota < 0 || nota > 10) {
                     System.out.println("Digite a nota da prova "+(j+1)+" (0 a 10): ");

@@ -6,7 +6,7 @@ public class Aluno {
 	private String nome;
 	private String turma;
 	private int[] nota;
-	Random r = new Random();
+	private static final Random r = new Random();
 	private int matricula = r.nextInt(100000);
 	private int notaCounter = 0;
 
@@ -50,7 +50,7 @@ public class Aluno {
 	public void exibirNotas(){
 		System.out.println("Notas de " + nome + ": ");
 		for (int i = 0; i < notaCounter; i++) {
-			System.out.println("Prova" + (i+1) + ": " + nota[i]);
+			System.out.println("Prova " + (i+1) + ": " + nota[i]);
 		}
 	}
 
